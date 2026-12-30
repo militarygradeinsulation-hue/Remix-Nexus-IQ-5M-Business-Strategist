@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Nexus IQ: 5M Business Strategist",
+  "description": "An ultra-intelligent business analysis platform with a built-in strategic network of 300+ industry leaders. It identifies fatal gaps and engineers perfect solutions for any business idea, document, or social media post.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
